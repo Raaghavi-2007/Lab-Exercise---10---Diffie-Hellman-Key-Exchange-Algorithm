@@ -6,9 +6,7 @@ To Implement Diffie Hellman Key Exchange Algorithm.
 # Procedure:
 
 1. Diffie-Hellman Key Exchange is used for securely sharing a secret key between two parties over an insecure channel.
-
 2. Initialization: Agree on a large prime number (p) and a primitive root (g) (both are public values).
-
 3. Key Exchange Process:
 - Each party selects a private key and calculates their public key using the formula (g^private key) mod p.
 - Each party then shares their public key with the other.
